@@ -1,0 +1,21 @@
+product_id,product_name,category,stock
+P001,Ethiopia Coffee,Coffee,96
+P002,Colombia Coffee,Coffee,29
+P003,Sumatra Coffee,Coffee,18
+P004,Guatemala Coffee,Coffee,109
+P005,Kenya Coffee,Coffee,50
+P006,Ceramic Mug,Merchandise,46
+P007,Travel Tumbler,Merchandise,43
+P008,Coffee Filter,Equipment,32
+P009,French Press,Equipment,109
+P010,V60 Dripper,Equipment,28
+P011,Paper Filters 100,Equipment,101
+P012,Vanilla Syrup,Syrup,109
+P013,Caramel Syrup,Syrup,84
+P014,Hazelnut Syrup,Syrup,26
+P015,Matcha Powder,Tea,90
+P016,Earl Grey Tea,Tea,69
+P017,Green Tea,Tea,19
+P018,Digital Scale,Equipment,18
+P019,Milk Pitcher,Equipment,26
+P020,Reusable Straw Set,Merchandise,42
